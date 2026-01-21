@@ -1,0 +1,12 @@
+global protocol example(role B, role C, role F, role G) {
+  rec t1 {
+    m3 from B to F;
+    choice at C {
+      m1 from C to G;
+      continue t1;
+    } or {
+      m2 from C to G;
+      continue t1;
+    }
+  }
+}

@@ -1,0 +1,402 @@
+[
+  [
+    "Rec t1 ( GComm D B [ Choice m3 ( GComm D G [ Choice m2 ( GComm E C [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm D B [ Choice m3 ( GComm D G [ Choice m2 ( GComm E C [ Choice m1 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm C G [ Choice m4 ( Rec t1 ( GComm A F [ Choice m3 ( GComm A E [ Choice m2 ( GComm G D [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ) ]",
+    "GComm C G [ Choice m4 ( Rec t1 ( GComm A F [ Choice m3 ( GComm A E [ Choice m2 ( GComm G D [ Choice m1 ( GComm A F [ Choice m3 ( GComm A E [ Choice m2 ( GComm G D [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ) ]"
+  ],
+  [
+    "GComm B G [ Choice m2 ( GComm E F [ Choice m1 ( GEnd ) ] ) , Choice m3 ( GComm E F [ Choice m1 ( GEnd ) ] ) ]",
+    "GComm B G [ Choice m2 ( GComm E F [ Choice m1 ( GEnd ) ] ) , Choice m3 ( GComm E F [ Choice m1 ( GEnd ) ] ) ]"
+  ],
+  [
+    "Rec t1 ( GComm B C [ Choice m3 ( GComm E A [ Choice m2 ( GComm D E [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm B C [ Choice m3 ( GComm E A [ Choice m2 ( GComm D E [ Choice m1 ( GComm B C [ Choice m3 ( GComm E A [ Choice m2 ( GComm D E [ Choice m1 ( GComm B C [ Choice m3 ( GComm E A [ Choice m2 ( GComm D E [ Choice m1 ( GComm B C [ Choice m3 ( GComm E A [ Choice m2 ( GComm D E [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm B C [ Choice m3 ( GComm D C [ Choice m1 ( GEnd ) , Choice m2 ( GEnd ) ] ) , Choice m4 ( GComm D C [ Choice m1 ( GEnd ) , Choice m2 ( GEnd ) ] ) ]",
+    "GComm B C [ Choice m3 ( GComm D C [ Choice m1 ( GEnd ) , Choice m2 ( GEnd ) ] ) , Choice m4 ( GComm D C [ Choice m1 ( GEnd ) , Choice m2 ( GEnd ) ] ) ]"
+  ],
+  [
+    "Rec t1 ( GComm E A [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] )",
+    "Rec t1 ( GComm E A [ Choice m1 ( GComm E A [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( continue t1 ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm D A [ Choice m2 ( GComm B C [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm D A [ Choice m2 ( GComm B C [ Choice m1 ( GComm D A [ Choice m2 ( GComm B C [ Choice m1 ( GComm D A [ Choice m2 ( GComm B C [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm F D [ Choice m2 ( GComm A F [ Choice m1 ( GEnd ) ] ) , Choice m3 ( GComm A F [ Choice m1 ( GEnd ) ] ) ]",
+    "GComm F D [ Choice m2 ( GComm A F [ Choice m1 ( GEnd ) ] ) , Choice m3 ( GComm A F [ Choice m1 ( GEnd ) ] ) ]"
+  ],
+  [
+    "GComm G C [ Choice m3 ( GComm E D [ Choice m2 ( GComm B E [ Choice m1 ( GEnd ) ] ) ] ) ]",
+    "GComm G C [ Choice m3 ( GComm E D [ Choice m2 ( GComm B E [ Choice m1 ( GEnd ) ] ) ] ) ]"
+  ],
+  [
+    "Rec t1 ( GComm E A [ Choice m3 ( GComm F C [ Choice m2 ( GComm G D [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm E A [ Choice m3 ( GComm F C [ Choice m2 ( GComm G D [ Choice m1 ( GComm E A [ Choice m3 ( GComm F C [ Choice m2 ( GComm G D [ Choice m1 ( GComm E A [ Choice m3 ( GComm F C [ Choice m2 ( GComm G D [ Choice m1 ( GComm E A [ Choice m3 ( GComm F C [ Choice m2 ( GComm G D [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm C A [ Choice m2 ( GComm C D [ Choice m1 ( continue t1 ) ] ) , Choice m3 ( GComm C D [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm C A [ Choice m2 ( GComm C D [ Choice m1 ( continue t1 ) ] ) , Choice m3 ( GComm C D [ Choice m1 ( continue t1 ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm A F [ Choice m6 ( GComm C B [ Choice m5 ( GComm D G [ Choice m4 ( GComm B C [ Choice m3 ( GComm C G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) ] ) ] ) ] )",
+    "Rec t1 ( GComm A F [ Choice m6 ( GComm C B [ Choice m5 ( GComm D G [ Choice m4 ( GComm B C [ Choice m3 ( GComm C G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm A G [ Choice m2 ( GComm G F [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm A G [ Choice m2 ( GComm G F [ Choice m1 ( GComm A G [ Choice m2 ( GComm G F [ Choice m1 ( GComm A G [ Choice m2 ( GComm G F [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm F G [ Choice m3 ( GComm C D [ Choice m1 ( GEnd ) , Choice m2 ( GEnd ) ] ) ]",
+    "GComm F G [ Choice m3 ( GComm C D [ Choice m1 ( GEnd ) , Choice m2 ( GEnd ) ] ) ]"
+  ],
+  [
+    "GComm B G [ Choice m2 ( GComm G D [ Choice m1 ( Rec t1 ( continue t1 ) ) ] ) , Choice m3 ( GComm G D [ Choice m1 ( Rec t2 ( continue t1 ) ) ] ) ]",
+    "GComm B G [ Choice m2 ( GComm G D [ Choice m1 ( Rec t1 ( continue t1 ) ) ] ) , Choice m3 ( GComm G D [ Choice m1 ( Rec t2 ( continue t1 ) ) ] ) ]"
+  ],
+  [
+    "Rec t1 ( GComm G A [ Choice m3 ( GComm C F [ Choice m2 ( GComm G A [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm G A [ Choice m3 ( GComm C F [ Choice m2 ( GComm G A [ Choice m1 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm E B [ Choice m4 ( GComm F A [ Choice m3 ( GComm D A [ Choice m2 ( GComm D E [ Choice m1 ( GEnd ) ] ) ] ) ] ) ]",
+    "GComm E B [ Choice m4 ( GComm F A [ Choice m3 ( GComm D A [ Choice m2 ( GComm D E [ Choice m1 ( GEnd ) ] ) ] ) ] ) ]"
+  ],
+  [
+    "GComm G E [ Choice m2 ( Rec t1 ( GComm G A [ Choice m1 ( continue t1 ) ] ) ) ]",
+    "GComm G E [ Choice m2 ( Rec t1 ( GComm G A [ Choice m1 ( GComm G A [ Choice m1 ( continue t1 ) ] ) ] ) ) ]"
+  ],
+  [
+    "Rec t1 ( GComm G C [ Choice m2 ( GComm B F [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm G C [ Choice m2 ( GComm B F [ Choice m1 ( GComm G C [ Choice m2 ( GComm B F [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm B C [ Choice m3 ( GComm A G [ Choice m2 ( GComm D A [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm B C [ Choice m3 ( GComm A G [ Choice m2 ( GComm D A [ Choice m1 ( GComm B C [ Choice m3 ( GComm A G [ Choice m2 ( GComm D A [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm F A [ Choice m3 ( Rec t1 ( GComm G E [ Choice m2 ( GComm B A [ Choice m1 ( continue t1 ) ] ) ] ) ) ]",
+    "GComm F A [ Choice m3 ( Rec t1 ( GComm G E [ Choice m2 ( GComm B A [ Choice m1 ( continue t1 ) ] ) ] ) ) ]"
+  ],
+  [
+    "Rec t1 ( GComm F D [ Choice m3 ( GComm A C [ Choice m2 ( GComm C A [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm F D [ Choice m3 ( GComm A C [ Choice m2 ( GComm C A [ Choice m1 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm D B [ Choice m2 ( GComm A B [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm D B [ Choice m2 ( GComm A B [ Choice m1 ( GComm D B [ Choice m2 ( GComm A B [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm C A [ Choice m3 ( Rec t1 ( GComm F G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ) ]",
+    "GComm C A [ Choice m3 ( Rec t1 ( GComm F G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ) ]"
+  ],
+  [
+    "Rec t1 ( GComm A B [ Choice m3 ( GComm B A [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm A B [ Choice m3 ( GComm B A [ Choice m1 ( GComm A B [ Choice m3 ( GComm B A [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) , Choice m2 ( GComm A B [ Choice m3 ( GComm B A [ Choice m1 ( continue t1 ) , Choice m2 ( GComm A B [ Choice m3 ( GComm B A [ Choice m1 ( GComm A B [ Choice m3 ( GComm B A [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) , Choice m2 ( GComm A B [ Choice m3 ( GComm B A [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm B A [ Choice m3 ( GComm F E [ Choice m2 ( GComm B G [ Choice m1 ( GEnd ) ] ) ] ) ]",
+    "GComm B A [ Choice m3 ( GComm F E [ Choice m2 ( GComm B G [ Choice m1 ( GEnd ) ] ) ] ) ]"
+  ],
+  [
+    "Rec t1 ( GComm B F [ Choice m3 ( GComm D F [ Choice m2 ( GComm A D [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm B F [ Choice m3 ( GComm D F [ Choice m2 ( GComm A D [ Choice m1 ( GComm B F [ Choice m3 ( GComm D F [ Choice m2 ( GComm A D [ Choice m1 ( GComm B F [ Choice m3 ( GComm D F [ Choice m2 ( GComm A D [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm A D [ Choice m2 ( GComm A E [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm A D [ Choice m2 ( GComm A E [ Choice m1 ( GComm A D [ Choice m2 ( GComm A E [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm A F [ Choice m2 ( GComm D G [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm A F [ Choice m2 ( GComm D G [ Choice m1 ( GComm A F [ Choice m2 ( GComm D G [ Choice m1 ( GComm A F [ Choice m2 ( GComm D G [ Choice m1 ( GComm A F [ Choice m2 ( GComm D G [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm F G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] )",
+    "Rec t1 ( GComm F G [ Choice m1 ( continue t1 ) , Choice m2 ( GComm F G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] )"
+  ],
+  [
+    "GComm E F [ Choice m3 ( Rec t1 ( GComm D F [ Choice m2 ( GComm C G [ Choice m1 ( continue t1 ) ] ) ] ) ) ]",
+    "GComm E F [ Choice m3 ( Rec t1 ( GComm D F [ Choice m2 ( GComm C G [ Choice m1 ( GComm D F [ Choice m2 ( GComm C G [ Choice m1 ( GComm D F [ Choice m2 ( GComm C G [ Choice m1 ( GComm D F [ Choice m2 ( GComm C G [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ) ]"
+  ],
+  [
+    "GComm F G [ Choice m5 ( GComm B C [ Choice m2 ( GComm F D [ Choice m1 ( GEnd ) ] ) , Choice m3 ( GComm F D [ Choice m1 ( GEnd ) ] ) , Choice m4 ( GComm F D [ Choice m1 ( GEnd ) ] ) ] ) ]",
+    "GComm F G [ Choice m5 ( GComm B C [ Choice m2 ( GComm F D [ Choice m1 ( GEnd ) ] ) , Choice m3 ( GComm F D [ Choice m1 ( GEnd ) ] ) , Choice m4 ( GComm F D [ Choice m1 ( GEnd ) ] ) ] ) ]"
+  ],
+  [
+    "Rec t1 ( GComm D C [ Choice m3 ( GComm C B [ Choice m2 ( GComm D F [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm D C [ Choice m3 ( GComm C B [ Choice m2 ( GComm D F [ Choice m1 ( GComm D C [ Choice m3 ( GComm C B [ Choice m2 ( GComm D F [ Choice m1 ( GComm D C [ Choice m3 ( GComm C B [ Choice m2 ( GComm D F [ Choice m1 ( GComm D C [ Choice m3 ( GComm C B [ Choice m2 ( GComm D F [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm F C [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) , Choice m3 ( continue t1 ) ] )",
+    "Rec t1 ( GComm F C [ Choice m1 ( GComm F C [ Choice m1 ( continue t1 ) , Choice m2 ( GComm F C [ Choice m1 ( GComm F C [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) , Choice m3 ( continue t1 ) ] ) , Choice m2 ( continue t1 ) , Choice m3 ( continue t1 ) ] ) , Choice m3 ( continue t1 ) ] ) , Choice m2 ( GComm F C [ Choice m1 ( GComm F C [ Choice m1 ( continue t1 ) , Choice m2 ( GComm F C [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) , Choice m3 ( continue t1 ) ] ) , Choice m3 ( continue t1 ) ] ) , Choice m2 ( continue t1 ) , Choice m3 ( continue t1 ) ] ) , Choice m3 ( continue t1 ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm E G [ Choice m2 ( GComm B E [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm E G [ Choice m2 ( GComm B E [ Choice m1 ( GComm E G [ Choice m2 ( GComm B E [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm C A [ Choice m6 ( GComm A B [ Choice m5 ( GComm A G [ Choice m4 ( GComm G F [ Choice m3 ( GComm F A [ Choice m2 ( GComm D B [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] )",
+    "Rec t1 ( GComm C A [ Choice m6 ( GComm A B [ Choice m5 ( GComm A G [ Choice m4 ( GComm G F [ Choice m3 ( GComm F A [ Choice m2 ( GComm D B [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm B E [ Choice m3 ( GComm E D [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm B E [ Choice m3 ( GComm E D [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm D B [ Choice m3 ( GComm A F [ Choice m2 ( GComm A E [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm D B [ Choice m3 ( GComm A F [ Choice m2 ( GComm A E [ Choice m1 ( GComm D B [ Choice m3 ( GComm A F [ Choice m2 ( GComm A E [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm D C [ Choice m2 ( GComm C F [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm D C [ Choice m2 ( GComm C F [ Choice m1 ( GComm D C [ Choice m2 ( GComm C F [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm F C [ Choice m3 ( GComm C G [ Choice m1 ( GEnd ) , Choice m2 ( GEnd ) ] ) , Choice m4 ( GComm C G [ Choice m1 ( GEnd ) , Choice m2 ( GEnd ) ] ) ]",
+    "GComm F C [ Choice m3 ( GComm C G [ Choice m1 ( GEnd ) , Choice m2 ( GEnd ) ] ) , Choice m4 ( GComm C G [ Choice m1 ( GEnd ) , Choice m2 ( GEnd ) ] ) ]"
+  ],
+  [
+    "Rec t1 ( GComm C G [ Choice m2 ( GComm F D [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm C G [ Choice m2 ( GComm F D [ Choice m1 ( GComm C G [ Choice m2 ( GComm F D [ Choice m1 ( GComm C G [ Choice m2 ( GComm F D [ Choice m1 ( GComm C G [ Choice m2 ( GComm F D [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm C D [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] )",
+    "Rec t1 ( GComm C D [ Choice m1 ( GComm C D [ Choice m1 ( GComm C D [ Choice m1 ( continue t1 ) , Choice m2 ( GComm C D [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) , Choice m2 ( GComm C D [ Choice m1 ( continue t1 ) , Choice m2 ( GComm C D [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) ] ) , Choice m2 ( GComm C D [ Choice m1 ( GComm C D [ Choice m1 ( continue t1 ) , Choice m2 ( GComm C D [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) , Choice m2 ( GComm C D [ Choice m1 ( GComm C D [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm G A [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] )",
+    "Rec t1 ( GComm G A [ Choice m1 ( GComm G A [ Choice m1 ( GComm G A [ Choice m1 ( GComm G A [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( continue t1 ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm G F [ Choice m3 ( GComm F C [ Choice m2 ( GComm D A [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm G F [ Choice m3 ( GComm F C [ Choice m2 ( GComm D A [ Choice m1 ( GComm G F [ Choice m3 ( GComm F C [ Choice m2 ( GComm D A [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm A D [ Choice m2 ( GComm D E [ Choice m1 ( continue t1 ) ] ) , Choice m3 ( GComm D E [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm A D [ Choice m2 ( GComm D E [ Choice m1 ( continue t1 ) ] ) , Choice m3 ( GComm D E [ Choice m1 ( continue t1 ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm D G [ Choice m3 ( GComm B A [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm D G [ Choice m3 ( GComm B A [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] )"
+  ],
+  [
+    "GComm D E [ Choice m2 ( GComm D C [ Choice m1 ( GEnd ) ] ) , Choice m3 ( GComm D C [ Choice m1 ( GEnd ) ] ) , Choice m4 ( GComm D C [ Choice m1 ( GEnd ) ] ) ]",
+    "GComm D E [ Choice m2 ( GComm D C [ Choice m1 ( GEnd ) ] ) , Choice m3 ( GComm D C [ Choice m1 ( GEnd ) ] ) , Choice m4 ( GComm D C [ Choice m1 ( GEnd ) ] ) ]"
+  ],
+  [
+    "GComm C E [ Choice m3 ( Rec t1 ( GComm B E [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ) ]",
+    "GComm C E [ Choice m3 ( Rec t1 ( GComm B E [ Choice m1 ( GComm B E [ Choice m1 ( GComm B E [ Choice m1 ( GComm B E [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( GComm B E [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) ) ]"
+  ],
+  [
+    "Rec t1 ( GComm C A [ Choice m2 ( GComm E B [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm C A [ Choice m2 ( GComm E B [ Choice m1 ( GComm C A [ Choice m2 ( GComm E B [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm G E [ Choice m3 ( GComm C E [ Choice m1 ( Rec t1 ( continue t1 ) ) , Choice m2 ( Rec t2 ( continue t1 ) ) ] ) ]",
+    "GComm G E [ Choice m3 ( GComm C E [ Choice m1 ( Rec t1 ( continue t1 ) ) , Choice m2 ( Rec t2 ( continue t1 ) ) ] ) ]"
+  ],
+  [
+    "Rec t1 ( GComm C E [ Choice m2 ( GComm C B [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm C E [ Choice m2 ( GComm C B [ Choice m1 ( GComm C E [ Choice m2 ( GComm C B [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm C G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] )",
+    "Rec t1 ( GComm C G [ Choice m1 ( GComm C G [ Choice m1 ( continue t1 ) , Choice m2 ( GComm C G [ Choice m1 ( GComm C G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( GComm C G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) ] ) , Choice m2 ( GComm C G [ Choice m1 ( GComm C G [ Choice m1 ( GComm C G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( GComm C G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) , Choice m2 ( continue t1 ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm D B [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] )",
+    "Rec t1 ( GComm D B [ Choice m1 ( GComm D B [ Choice m1 ( continue t1 ) , Choice m2 ( GComm D B [ Choice m1 ( GComm D B [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( continue t1 ) ] ) ] ) , Choice m2 ( GComm D B [ Choice m1 ( continue t1 ) , Choice m2 ( GComm D B [ Choice m1 ( GComm D B [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm E G [ Choice m3 ( GComm E G [ Choice m2 ( GComm G D [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm E G [ Choice m3 ( GComm E G [ Choice m2 ( GComm G D [ Choice m1 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm E A [ Choice m2 ( Rec t1 ( GComm D C [ Choice m1 ( continue t1 ) ] ) ) ]",
+    "GComm E A [ Choice m2 ( Rec t1 ( GComm D C [ Choice m1 ( GComm D C [ Choice m1 ( GComm D C [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ) ]"
+  ],
+  [
+    "Rec t1 ( GComm A C [ Choice m3 ( GComm B C [ Choice m2 ( GComm F D [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm A C [ Choice m3 ( GComm B C [ Choice m2 ( GComm F D [ Choice m1 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm B C [ Choice m3 ( GComm C E [ Choice m2 ( GComm D E [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm B C [ Choice m3 ( GComm C E [ Choice m2 ( GComm D E [ Choice m1 ( GComm B C [ Choice m3 ( GComm C E [ Choice m2 ( GComm D E [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm D F [ Choice m2 ( GComm F E [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm D F [ Choice m2 ( GComm F E [ Choice m1 ( GComm D F [ Choice m2 ( GComm F E [ Choice m1 ( GComm D F [ Choice m2 ( GComm F E [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm D G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] )",
+    "Rec t1 ( GComm D G [ Choice m1 ( continue t1 ) , Choice m2 ( GComm D G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm A E [ Choice m3 ( GComm A D [ Choice m2 ( GComm B D [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm A E [ Choice m3 ( GComm A D [ Choice m2 ( GComm B D [ Choice m1 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm B G [ Choice m3 ( GComm G C [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm B G [ Choice m3 ( GComm G C [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] )"
+  ],
+  [
+    "GComm D C [ Choice m3 ( GComm F B [ Choice m1 ( Rec t1 ( continue t1 ) ) , Choice m2 ( Rec t2 ( continue t1 ) ) ] ) ]",
+    "GComm D C [ Choice m3 ( GComm F B [ Choice m1 ( Rec t1 ( continue t1 ) ) , Choice m2 ( Rec t2 ( continue t1 ) ) ] ) ]"
+  ],
+  [
+    "Rec t1 ( GComm A B [ Choice m3 ( GComm A B [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm A B [ Choice m3 ( GComm A B [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm A B [ Choice m3 ( GComm B A [ Choice m2 ( GComm B D [ Choice m1 ( continue t1 ) ] ) ] ) , Choice m4 ( GComm B A [ Choice m2 ( GComm B D [ Choice m1 ( continue t1 ) ] ) ] ) , Choice m5 ( GComm B A [ Choice m2 ( GComm B D [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm A B [ Choice m3 ( GComm B A [ Choice m2 ( GComm B D [ Choice m1 ( continue t1 ) ] ) ] ) , Choice m4 ( GComm B A [ Choice m2 ( GComm B D [ Choice m1 ( continue t1 ) ] ) ] ) , Choice m5 ( GComm B A [ Choice m2 ( GComm B D [ Choice m1 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm E G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) , Choice m3 ( continue t1 ) ] )",
+    "Rec t1 ( GComm E G [ Choice m1 ( continue t1 ) , Choice m2 ( GComm E G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) , Choice m3 ( continue t1 ) ] ) , Choice m3 ( GComm E G [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) , Choice m3 ( continue t1 ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm B F [ Choice m4 ( GComm F C [ Choice m3 ( GComm D A [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) , Choice m5 ( GComm F C [ Choice m3 ( GComm D A [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm B F [ Choice m4 ( GComm F C [ Choice m3 ( GComm D A [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) , Choice m5 ( GComm F C [ Choice m3 ( GComm D A [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm A G [ Choice m3 ( GComm C E [ Choice m2 ( GComm G B [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm A G [ Choice m3 ( GComm C E [ Choice m2 ( GComm G B [ Choice m1 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm C A [ Choice m3 ( GComm B E [ Choice m2 ( GComm D C [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm C A [ Choice m3 ( GComm B E [ Choice m2 ( GComm D C [ Choice m1 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm F C [ Choice m4 ( GComm F D [ Choice m3 ( GComm B F [ Choice m2 ( GComm F E [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] )",
+    "Rec t1 ( GComm F C [ Choice m4 ( GComm F D [ Choice m3 ( GComm B F [ Choice m2 ( GComm F E [ Choice m1 ( GComm F C [ Choice m4 ( GComm F D [ Choice m3 ( GComm B F [ Choice m2 ( GComm F E [ Choice m1 ( GComm F C [ Choice m4 ( GComm F D [ Choice m3 ( GComm B F [ Choice m2 ( GComm F E [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm C F [ Choice m3 ( GComm E A [ Choice m2 ( Rec t1 ( GComm F E [ Choice m1 ( continue t1 ) ] ) ) ] ) ]",
+    "GComm C F [ Choice m3 ( GComm E A [ Choice m2 ( Rec t1 ( GComm F E [ Choice m1 ( GComm F E [ Choice m1 ( continue t1 ) ] ) ] ) ) ] ) ]"
+  ],
+  [
+    "Rec t1 ( GComm E D [ Choice m2 ( GComm F C [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm E D [ Choice m2 ( GComm F C [ Choice m1 ( GComm E D [ Choice m2 ( GComm F C [ Choice m1 ( GComm E D [ Choice m2 ( GComm F C [ Choice m1 ( GComm E D [ Choice m2 ( GComm F C [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm B A [ Choice m6 ( GComm F B [ Choice m5 ( GComm C B [ Choice m4 ( Rec t1 ( GComm C B [ Choice m3 ( GComm A C [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) ) ] ) ] ) ]",
+    "GComm B A [ Choice m6 ( GComm F B [ Choice m5 ( GComm C B [ Choice m4 ( Rec t1 ( GComm C B [ Choice m3 ( GComm A C [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) ) ] ) ] ) ]"
+  ],
+  [
+    "Rec t1 ( GComm G C [ Choice m3 ( GComm E G [ Choice m2 ( GComm B C [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm G C [ Choice m3 ( GComm E G [ Choice m2 ( GComm B C [ Choice m1 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm E G [ Choice m5 ( GComm D E [ Choice m3 ( GComm A D [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) , Choice m4 ( GComm A D [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm E G [ Choice m5 ( GComm D E [ Choice m3 ( GComm A D [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) , Choice m4 ( GComm A D [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm E G [ Choice m4 ( GComm G D [ Choice m3 ( GComm C G [ Choice m2 ( GComm B C [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] )",
+    "Rec t1 ( GComm E G [ Choice m4 ( GComm G D [ Choice m3 ( GComm C G [ Choice m2 ( GComm B C [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm G F [ Choice m3 ( GComm F E [ Choice m2 ( GComm A C [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm G F [ Choice m3 ( GComm F E [ Choice m2 ( GComm A C [ Choice m1 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm G B [ Choice m2 ( GComm G B [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm G B [ Choice m2 ( GComm G B [ Choice m1 ( GComm G B [ Choice m2 ( GComm G B [ Choice m1 ( GComm G B [ Choice m2 ( GComm G B [ Choice m1 ( GComm G B [ Choice m2 ( GComm G B [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm D E [ Choice m3 ( GComm B A [ Choice m2 ( GComm F D [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm D E [ Choice m3 ( GComm B A [ Choice m2 ( GComm F D [ Choice m1 ( GComm D E [ Choice m3 ( GComm B A [ Choice m2 ( GComm F D [ Choice m1 ( GComm D E [ Choice m3 ( GComm B A [ Choice m2 ( GComm F D [ Choice m1 ( GComm D E [ Choice m3 ( GComm B A [ Choice m2 ( GComm F D [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm F G [ Choice m4 ( Rec t1 ( GComm A G [ Choice m2 ( GComm A G [ Choice m1 ( continue t1 ) ] ) , Choice m3 ( GComm A G [ Choice m1 ( continue t1 ) ] ) ] ) ) ]",
+    "GComm F G [ Choice m4 ( Rec t1 ( GComm A G [ Choice m2 ( GComm A G [ Choice m1 ( GComm A G [ Choice m2 ( GComm A G [ Choice m1 ( GComm A G [ Choice m2 ( GComm A G [ Choice m1 ( continue t1 ) ] ) , Choice m3 ( GComm A G [ Choice m1 ( continue t1 ) ] ) ] ) ] ) , Choice m3 ( GComm A G [ Choice m1 ( GComm A G [ Choice m2 ( GComm A G [ Choice m1 ( continue t1 ) ] ) , Choice m3 ( GComm A G [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) , Choice m3 ( GComm A G [ Choice m1 ( continue t1 ) ] ) ] ) ) ]"
+  ],
+  [
+    "GComm C G [ Choice m3 ( GComm G C [ Choice m1 ( GEnd ) , Choice m2 ( GEnd ) ] ) ]",
+    "GComm C G [ Choice m3 ( GComm G C [ Choice m1 ( GEnd ) , Choice m2 ( GEnd ) ] ) ]"
+  ],
+  [
+    "Rec t1 ( GComm F D [ Choice m3 ( GComm F D [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm F D [ Choice m3 ( GComm F D [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] )"
+  ],
+  [
+    "GComm C D [ Choice m4 ( Rec t1 ( GComm D A [ Choice m2 ( GComm A G [ Choice m1 ( continue t1 ) ] ) , Choice m3 ( GComm A G [ Choice m1 ( continue t1 ) ] ) ] ) ) ]",
+    "GComm C D [ Choice m4 ( Rec t1 ( GComm D A [ Choice m2 ( GComm A G [ Choice m1 ( continue t1 ) ] ) , Choice m3 ( GComm A G [ Choice m1 ( continue t1 ) ] ) ] ) ) ]"
+  ],
+  [
+    "Rec t1 ( GComm G B [ Choice m3 ( GComm E B [ Choice m2 ( GComm E D [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm G B [ Choice m3 ( GComm E B [ Choice m2 ( GComm E D [ Choice m1 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm D B [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] )",
+    "Rec t1 ( GComm D B [ Choice m1 ( continue t1 ) , Choice m2 ( GComm D B [ Choice m1 ( GComm D B [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( continue t1 ) ] ) ] )"
+  ],
+  [
+    "GComm G F [ Choice m1 ( Rec t1 ( continue t1 ) ) , Choice m2 ( Rec t2 ( continue t1 ) ) , Choice m3 ( Rec t3 ( continue t1 ) ) ]",
+    "GComm G F [ Choice m1 ( Rec t1 ( continue t1 ) ) , Choice m2 ( Rec t2 ( continue t1 ) ) , Choice m3 ( Rec t3 ( continue t1 ) ) ]"
+  ],
+  [
+    "GComm A E [ Choice m1 ( Rec t1 ( continue t1 ) ) , Choice m2 ( Rec t2 ( continue t1 ) ) , Choice m3 ( Rec t3 ( continue t1 ) ) ]",
+    "GComm A E [ Choice m1 ( Rec t1 ( continue t1 ) ) , Choice m2 ( Rec t2 ( continue t1 ) ) , Choice m3 ( Rec t3 ( continue t1 ) ) ]"
+  ],
+  [
+    "GComm D G [ Choice m3 ( Rec t1 ( GComm E D [ Choice m2 ( GComm B E [ Choice m1 ( continue t1 ) ] ) ] ) ) ]",
+    "GComm D G [ Choice m3 ( Rec t1 ( GComm E D [ Choice m2 ( GComm B E [ Choice m1 ( GComm E D [ Choice m2 ( GComm B E [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ) ]"
+  ],
+  [
+    "Rec t1 ( GComm A F [ Choice m2 ( GComm C E [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm A F [ Choice m2 ( GComm C E [ Choice m1 ( GComm A F [ Choice m2 ( GComm C E [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm F D [ Choice m2 ( GComm A G [ Choice m1 ( GEnd ) ] ) , Choice m3 ( GComm A G [ Choice m1 ( GEnd ) ] ) , Choice m4 ( GComm A G [ Choice m1 ( GEnd ) ] ) ]",
+    "GComm F D [ Choice m2 ( GComm A G [ Choice m1 ( GEnd ) ] ) , Choice m3 ( GComm A G [ Choice m1 ( GEnd ) ] ) , Choice m4 ( GComm A G [ Choice m1 ( GEnd ) ] ) ]"
+  ],
+  [
+    "Rec t1 ( GComm G E [ Choice m3 ( GComm A F [ Choice m2 ( GComm G C [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm G E [ Choice m3 ( GComm A F [ Choice m2 ( GComm G C [ Choice m1 ( continue t1 ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm A C [ Choice m3 ( GComm D G [ Choice m2 ( GComm E G [ Choice m1 ( GEnd ) ] ) ] ) , Choice m4 ( GComm D G [ Choice m2 ( GComm E G [ Choice m1 ( GEnd ) ] ) ] ) ]",
+    "GComm A C [ Choice m3 ( GComm D G [ Choice m2 ( GComm E G [ Choice m1 ( GEnd ) ] ) ] ) , Choice m4 ( GComm D G [ Choice m2 ( GComm E G [ Choice m1 ( GEnd ) ] ) ] ) ]"
+  ],
+  [
+    "GComm F E [ Choice m2 ( Rec t1 ( GComm C A [ Choice m1 ( continue t1 ) ] ) ) ]",
+    "GComm F E [ Choice m2 ( Rec t1 ( GComm C A [ Choice m1 ( GComm C A [ Choice m1 ( GComm C A [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ) ]"
+  ],
+  [
+    "GComm E F [ Choice m3 ( Rec t1 ( GComm C F [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ) ]",
+    "GComm E F [ Choice m3 ( Rec t1 ( GComm C F [ Choice m1 ( GComm C F [ Choice m1 ( GComm C F [ Choice m1 ( GComm C F [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( continue t1 ) ] ) , Choice m2 ( GComm C F [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) , Choice m2 ( continue t1 ) ] ) ) ]"
+  ],
+  [
+    "Rec t1 ( GComm E G [ Choice m3 ( GComm E G [ Choice m2 ( GComm G A [ Choice m1 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm E G [ Choice m3 ( GComm E G [ Choice m2 ( GComm G A [ Choice m1 ( GComm E G [ Choice m3 ( GComm E G [ Choice m2 ( GComm G A [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm B E [ Choice m2 ( GComm G E [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm B E [ Choice m2 ( GComm G E [ Choice m1 ( GComm B E [ Choice m2 ( GComm G E [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm D G [ Choice m4 ( GComm C E [ Choice m3 ( GComm C G [ Choice m2 ( GComm B A [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] )",
+    "Rec t1 ( GComm D G [ Choice m4 ( GComm C E [ Choice m3 ( GComm C G [ Choice m2 ( GComm B A [ Choice m1 ( GComm D G [ Choice m4 ( GComm C E [ Choice m3 ( GComm C G [ Choice m2 ( GComm B A [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm A C [ Choice m2 ( GComm G F [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm A C [ Choice m2 ( GComm G F [ Choice m1 ( GComm A C [ Choice m2 ( GComm G F [ Choice m1 ( GComm A C [ Choice m2 ( GComm G F [ Choice m1 ( GComm A C [ Choice m2 ( GComm G F [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "GComm B D [ Choice m3 ( Rec t1 ( GComm G B [ Choice m2 ( GComm F B [ Choice m1 ( continue t1 ) ] ) ] ) ) ]",
+    "GComm B D [ Choice m3 ( Rec t1 ( GComm G B [ Choice m2 ( GComm F B [ Choice m1 ( continue t1 ) ] ) ] ) ) ]"
+  ],
+  [
+    "Rec t1 ( GComm D B [ Choice m2 ( GComm B A [ Choice m1 ( continue t1 ) ] ) ] )",
+    "Rec t1 ( GComm D B [ Choice m2 ( GComm B A [ Choice m1 ( GComm D B [ Choice m2 ( GComm B A [ Choice m1 ( GComm D B [ Choice m2 ( GComm B A [ Choice m1 ( continue t1 ) ] ) ] ) ] ) ] ) ] ) ] )"
+  ],
+  [
+    "Rec t1 ( GComm D E [ Choice m4 ( GComm D B [ Choice m3 ( GComm F C [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) ] )",
+    "Rec t1 ( GComm D E [ Choice m4 ( GComm D B [ Choice m3 ( GComm F C [ Choice m1 ( continue t1 ) , Choice m2 ( continue t1 ) ] ) ] ) ] )"
+  ]
+]

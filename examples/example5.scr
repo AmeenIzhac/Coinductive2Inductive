@@ -1,0 +1,9 @@
+global protocol example(role C, role E, role G) {
+  m3 from G to C;
+  m2 from G to E;
+  rec t1 {
+    m1 from G to E;
+    m1 from G to E;
+    continue t1;
+  }
+}
