@@ -66,37 +66,42 @@ global protocol example(role B, role F, role G) {
 
 If you want to train a new model:
 
-1. Prepare your training data as a JSON file with pairs of (coinductive, inductive) protocol representations
+1. Prepare your training data as a JSON file with pairs of (coinductive, inductive) protocol representations and place it in the `data/` folder
 
 2. Run the training script:
    ```bash
-   python train.py
+   python -m src.train
    ```
 
    This will:
-   - Load training samples from `samples100k.json`
+   - Load training samples from `data/samples100k.json`
    - Train the transformer model
-   - Save the trained model to `model.pt`
+   - Save the trained model to `data/model.pt`
 
 ### Project Structure
 
 ```
 Coinductive2Inductive/
 ├── generate.py          # CLI for running inference
-├── model.py             # Transformer model architecture
-├── protocol.py          # Protocol types and parsing functions
-├── train.py             # Training script
-├── mpst_generator.py    # MPST protocol generator
-├── model.pt             # Pre-trained model weights
 ├── requirements.txt     # Python dependencies
-├── examples/            # Example Scribble protocol files
-│   ├── example1.scr
-│   ├── example2.scr
-│   └── ...
-└── samples100k.json     # Training data
+├── README.md
+├── src/                 # Source code package
+│   ├── __init__.py
+│   ├── model.py         # Transformer model architecture
+│   ├── protocol.py      # Protocol types and parsing functions
+│   ├── train.py         # Training script
+│   └── mpst_generator.py# MPST protocol generator
+├── data/                # Model and training data
+│   ├── model.pt         # Pre-trained model weights
+│   ├── samples100k.json # Training data (100k samples)
+│   ├── sapmles40k.json  # Training data (40k samples)
+│   └── test-samples.json# Test data
+└── examples/            # Example Scribble protocol files
+    ├── example1.scr
+    ├── example2.scr
+    └── ...
 ```
 
 ## License
 
 [Add your license here]
-# Coinductive2Inductive

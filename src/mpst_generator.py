@@ -4,7 +4,7 @@ import copy
 import random
 import numpy as np
 
-from protocol import (
+from .protocol import (
     Action,
     GEnd,
     GRec,

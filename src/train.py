@@ -11,7 +11,7 @@ from torch import nn
 from torch.nn.utils.rnn import pad_sequence
 from torch.utils.data import DataLoader, Dataset, random_split
 
-from model import (
+from .model import (
     DEVICE,
     EMB_SIZE,
     NHEAD,
@@ -31,7 +31,11 @@ from model import (
 # Training Hyperparameters
 # ─────────────────────────────────────────────────────────────────────────────
 # 0.22 on 50000-1
-DATA_PATH = "samples100k.json"
+# Get project root directory (parent of src folder)
+PROJECT_ROOT = Path(__file__).parent.parent
+DATA_DIR = PROJECT_ROOT / "data"
+
+DATA_PATH = DATA_DIR / "samples100k.json"
 BATCH_SIZE = 16
 LR = 1.2e-4
 # LR = 1.2e-4
@@ -237,7 +241,7 @@ def evaluate(model, dataloader, criterion, src_pad_idx, tgt_pad_idx):
 
 def test_100(model):
     """Test model accuracy on the test set."""
-    with open("test-samples.json", "r") as f:
+    with open(DATA_DIR / "test-samples.json", "r") as f:
         data = json.load(f)
     cnt = 0
     for src, tgt in data:
@@ -312,8 +316,9 @@ def main():
         metrics.extend([f"val_loss={val_loss:.4f}", f"val_ppl={math.exp(val_loss):.2f}"])
     print(" | ".join(metrics))
     
-    torch.save({ 'model': model.state_dict() }, "model.pt")
-    print("Model saved to model.pt")
+    model_path = DATA_DIR / "model.pt"
+    torch.save({ 'model': model.state_dict() }, model_path)
+    print(f"Model saved to {model_path}")
 
 
 if __name__ == "__main__":
