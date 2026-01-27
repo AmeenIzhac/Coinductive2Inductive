@@ -260,23 +260,26 @@ def projectable(gcomm):
 # ─────────────────────────────────────────────────────────────────────────────
 # Training Data Generation (Example Usage)
 # ─────────────────────────────────────────────────────────────────────────────
-# TARGET_COUNT = 100000
-# pairs = []
 
-# while len(pairs) < TARGET_COUNT:
+if __name__ == "__main__":
+    
+    TARGET_COUNT = 100000
+    pairs = []
 
-#     gcomm = genitcallerdud()
+    while len(pairs) < TARGET_COUNT:
 
-#     if not projectable(gcomm):
-#         raise Exception("hooo duda")
+        gcomm = genitcallerdud()
 
-#     coinductive_gcomm = unfold_recs(gcomm)
+        if not projectable(gcomm):
+            raise Exception("hooo duda")
 
-#     if projectable(coinductive_gcomm) and 1 < gcomm.size() < 15 and 2 < coinductive_gcomm.size() < 30:
-#         pairs.append([coinductive_gcomm.to_compact_string(), gcomm.to_compact_string()])
-#         print(f"Collected {len(pairs)}/{TARGET_COUNT}")
+        coinductive_gcomm = unfold_recs(gcomm)
 
-# with open("samples100k.json", "w") as f:
-#     json.dump(pairs, f, indent=2)
+        if projectable(coinductive_gcomm) and 1 < gcomm.size() < 15 and 2 < coinductive_gcomm.size() < 30:
+            pairs.append([coinductive_gcomm.to_compact_string(), gcomm.to_compact_string()])
+            print(f"Collected {len(pairs)}/{TARGET_COUNT}")
 
-# print(f"Saved {len(pairs)} pairs to samples100k.json")
+    with open("samples100k.json", "w") as f:
+        json.dump(pairs, f, indent=2)
+
+    print(f"Saved {len(pairs)} pairs to samples100k.json")
